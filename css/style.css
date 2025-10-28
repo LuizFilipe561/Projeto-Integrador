@@ -327,8 +327,26 @@ body {
   margin-bottom: 1rem;
 }
 
-#feedbackMsg {
-    text-align: center;
+
+.feedback-toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 15px 25px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
     font-size: 1rem;
-    transition: 0.3s ease;
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: all 0.4s ease;
+    z-index: 9999;
 }
+
+.feedback-toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+

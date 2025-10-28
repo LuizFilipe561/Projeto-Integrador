@@ -1,22 +1,27 @@
 const form = document.querySelector("#formContato");
-const feedback = document.querySelector("#feedbackMsg");
-const botao = document.querySelector("#botaoEnviar");
 
-if (form && botao && feedback) {
+if (form) {
     form.addEventListener("submit", function (e) {
-        e.preventDefault(); 
-        feedback.textContent = "Mensagem enviada com sucesso! Em breve entraremos em contato.";
-        feedback.style.color = "#008000";
-        feedback.style.fontWeight = "bold";
-        feedback.style.marginTop = "1rem";
-        botao.style.backgroundColor = "#e30613";
-        botao.style.color = "#fff";
-        botao.style.transition = "0.3s";
+        e.preventDefault();
+        const toast = document.createElement("div");
+        toast.classList.add("feedback-toast");
+        toast.textContent = "Mensagem enviada com sucesso!";
+        document.body.appendChild(toast);
+
+        setTimeout(() => {
+            toast.classList.add("show");
+        }, 100);
+
+        setTimeout(() => {
+            toast.classList.remove("show");
+            setTimeout(() => toast.remove(), 400);
+        }, 3000);
         form.reset();
     });
 }
 
 const imagensProdutos = document.querySelectorAll(".produto img, .categoria-item img");
+
 imagensProdutos.forEach((img) => {
     img.addEventListener("mouseover", () => {
         img.style.transform = "scale(1.1)";
@@ -29,4 +34,5 @@ imagensProdutos.forEach((img) => {
         img.style.border = "none";
     });
 });
+
 

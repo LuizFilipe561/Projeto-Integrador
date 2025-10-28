@@ -1,30 +1,27 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chinelo Express</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Chinelo Express</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+  <header class="cabecalho">
+    <div class="logo">
+      <h1>chinelo<span>express</span></h1>
+    </div>
+    <nav class="menu">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html" class="ativo">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <script src="script.js"></script>
-
-    <header class="cabecalho">
-        <div class="logo">
-            <h1>Chinelo <span>Express</span></h1>
-        </div>
-
-        <nav class="menu">
-            <ul>
-                <li><a href="index.html ">Início</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
-        </nav>
-    </header>
-
-<main class="contato">
+  <main class="contato">
   <section class="info-contato">
     <h2>Entre em Contato</h2>
     <p>Tem alguma dúvida, sugestão ou deseja saber mais sobre nossos produtos?  
@@ -32,7 +29,7 @@
   </section>
 
   <section class="formulario">
-    <form action="#" method="post">
+    <form id="formContato">
       <label for="nome">Nome</label>
       <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
 
@@ -42,9 +39,7 @@
       <label for="mensagem">Mensagem</label>
       <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui" required></textarea>
 
-      <button type="submit">Enviar</button>
-
-      <p id="feedbackMsg"></p>
+      <button type="submit" id="botaoEnviar">Enviar</button>
     </form>
   </section>
 
@@ -56,7 +51,34 @@
   </section>
 </main>
 
-<script src="script.js"></script>
+  <footer class="rodape">
+    <div class="links-rodape">
+      <div class="coluna">
+        <h4>Institucional</h4>
+        <ul>
+          <li><a href="sobre.html">Sobre nós</a></li>
+          <li><a href="contato.html">Fale conosco</a></li>
+        </ul>
+      </div>
+      <div class="coluna">
+        <h4>Ajuda</h4>
+        <ul>
+          <li><a href="#">Trocas e Devoluções</a></li>
+          <li><a href="#">Política de Privacidade</a></li>
+        </ul>
+      </div>
+      <div class="coluna">
+        <h4>Redes Sociais</h4>
+        <div class="redes-sociais">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <p class="copy">© 2025 Chinelo Express - Todos os direitos reservados</p>
+  </footer>
+  <script src="script.js"></script>
 
 </body>
 </html>
